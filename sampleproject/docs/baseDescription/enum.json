@@ -1,0 +1,179 @@
+{
+  "enums": [
+    {
+      "enumName": "Status",
+      "description": "ステータス",
+      "values": [
+        {
+          "value": "EDITING",
+          "label": "編集中",
+          "description": "起案者が編集中"
+        },
+        {
+          "value": "PROCUREMENT",
+          "label": "調達中",
+          "description": "調達処理中"
+        },
+        {
+          "value": "ORDER_WAIT",
+          "label": "発注待ち",
+          "description": "発注処理待ち"
+        },
+        {
+          "value": "DELIVERY_WAIT",
+          "label": "納品待ち",
+          "description": "納品待ち"
+        },
+        {
+          "value": "INSPECTION_WAIT",
+          "label": "検査待ち",
+          "description": "検査待ち"
+        },
+        {
+          "value": "BILLING_WAIT",
+          "label": "請求書受領待ち",
+          "description": "請求書待ち"
+        },
+        {
+          "value": "PAYMENT_WAIT",
+          "label": "支払待ち",
+          "description": "支払処理待ち"
+        },
+        {
+          "value": "COMPLETED",
+          "label": "完了",
+          "description": "全処理完了"
+        },
+        {
+          "value": "CANCELLED",
+          "label": "中止",
+          "description": "案件中止"
+        }
+      ]
+    },
+    {
+      "enumName": "Role",
+      "description": "システムロール",
+      "values": [
+        {
+          "value": "ROLE_USER",
+          "label": "一般ユーザー",
+          "description": "原課職員（調達案件を所管する組織に所属しているIPA職員）"
+        },
+        {
+          "value": "ROLE_FINANCE",
+          "label": "財務担当者",
+          "description": "財務部職員（財務部配下の組織に所属しているIPA職員）"
+        },
+        {
+          "value": "ROLE_MANAGER",
+          "label": "業務管理者",
+          "description": "調達管理業務職員（調達管理業務の管理を行うIPA職員）"
+        },
+        {
+          "value": "ROLE_ADMIN",
+          "label": "システム管理者",
+          "description": "システム管理者（本システムの管理を行うIPAの職員）"
+        },
+        {
+          "value": "ROLE_VENDER",
+          "label": "保守ユーザー",
+          "description": "保守ユーザー（システム保守を行うベンダー作業者）"
+        }
+      ]
+    },
+    {
+      "enumName": "LogoutCase",
+      "description": "ログアウト契機",
+      "values": [
+        {
+          "value": "MANUAL",
+          "label": "手動ログアウト",
+          "description": ""
+        },
+        {
+          "value": "RELOGIN",
+          "label": "再ログイン",
+          "description": ""
+        },
+        {
+          "value": "TIMEOUT",
+          "label": "タイムアウトログアウト",
+          "description": ""
+        },
+        {
+          "value": "SESSION_EXPIRED",
+          "label": "セッション期限切れ",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "enumName": "ActionType",
+      "description": "操作種別",
+      "values": [
+        {
+          "value": "CREATE",
+          "label": "作成",
+          "description": ""
+        },
+        {
+          "value": "UPDATE",
+          "label": "更新",
+          "description": ""
+        },
+        {
+          "value": "DELETE",
+          "label": "削除",
+          "description": ""
+        },
+        {
+          "value": "LOGIN",
+          "label": "ログイン",
+          "description": ""
+        },
+        {
+          "value": "LOGOUT",
+          "label": "ログアウト",
+          "description": ""
+        },
+        {
+          "value": "START_SYSTEM",
+          "label": "システム起動",
+          "description": ""
+        },
+        {
+          "value": "STOP_SYSTEM",
+          "label": "システム停止",
+          "description": ""
+        },
+        {
+          "value": "WORKFLOW",
+          "label": "ワークフロー",
+          "description": "ワークフローの進行に伴う操作"
+        }
+      ]
+    },
+    {
+      "enumName": "InformationLevel",
+      "description": "情報レベル",
+      "values": [
+        {
+          "value": "NORMAL",
+          "label": "通常",
+          "description": ""
+        },
+        {
+          "value": "IMPORTANT",
+          "label": "重要",
+          "description": ""
+        },
+        {
+          "value": "CRITICAL",
+          "label": "最重要",
+          "description": ""
+        }
+      ]
+    }
+  ]
+}

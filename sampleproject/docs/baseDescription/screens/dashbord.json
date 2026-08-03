@@ -1,0 +1,109 @@
+{
+  "screenId": "dashbord",
+  "screenName": "ダッシュボード画面",
+  "items": [
+    {
+      "name": "インフォメーション",
+      "physicalName": "Information",
+      "dataType": "group",
+      "visible": true,
+      "caption": "インフォメーション",
+      "description": "インフォメーションリストを表示する領域"
+    },
+    {
+      "name": "管理者向け",
+      "physicalName": "AdminGroup",
+      "dataType": "group",
+      "visible": true,
+      "caption": "管理者向け",
+      "description": "管理者向けの情報を表示するグループ",
+      "chileds": [
+        {
+          "name": "マスターメンテナンス",
+          "physicalName": "MasterMaintenanceButton",
+          "dataType": "Button",
+          "visible": true,
+          "caption": "マスターメンテナンス",
+          "description": "マスターメンテナンス画面に遷移する"
+        }
+      ]
+    },
+    {
+      "name": "調達案件一覧",
+      "physicalName": "ProcurementList",
+      "dataType": "list",
+      "visible": true,
+      "caption": "調達案件一覧",
+      "description": "調達案件の一覧を表示するリスト",
+      "newButton":true,
+      "chileds": [
+        {
+          "name": "調達ID",
+          "physicalName": "procurement_id",
+          "domain": "調達ID",
+          "sortable": true,
+          "filterable": true
+        },
+        {
+          "name": "案件名",
+          "physicalName": "ProjectName",
+          "domain": "案件名",
+          "sortable": true,
+          "filterable": true
+        },
+        {
+          "name": "起案組織ID",
+          "physicalName": "drafting_organization_id",
+          "domain": "組織ID",
+          "hidden": true
+        },
+        {
+          "name": "起案組織名",
+          "physicalName": "drafting_organization_name",
+          "domain": "組織名",
+          "sortable": true,
+          "filterable": true
+        },
+        {
+          "name": "起案者ID",
+          "physicalName": "drafter_user_id",
+          "domain": "ユーザーID",
+          "hidden": true
+        },
+        {
+          "name": "起案者名",
+          "physicalName": "drafter_user_name",
+          "domain": "ユーザー名",
+          "sortable": true,
+          "filterable": true
+        },
+        {
+          "name": "起案日",
+          "physicalName": "draft_date",
+          "domain": "日付",
+          "sortable": true,
+          "filterable": true
+        },
+        {
+          "name": "ステータス",
+          "physicalName": "status_name",
+          "domain": "StatusName",
+          "sortable": true,
+          "filterable": true
+        },
+        {
+          "name": "詳細",
+          "physicalName": "detail_button",
+          "dataType": "Button",
+          "description": "詳細画面を表示するボタン"
+        },
+        {
+          "name": "編集",
+          "physicalName": "edit_button",
+          "dataType": "Button",
+          "description": "編集画面を表示するボタン"
+        }
+      ]
+    }
+  ]
+}

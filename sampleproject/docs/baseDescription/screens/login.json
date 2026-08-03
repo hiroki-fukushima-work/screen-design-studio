@@ -1,0 +1,32 @@
+{
+  "screenId": "login",
+  "screenName": "ログイン画面",
+  "items": [
+    {
+      "name": "ユーザーID",
+      "physicalName": "UserId",
+      "visible": true,
+      "editable": false,
+      "required": true,
+      "domain": "ユーザーID",
+      "caption": "ログイン"
+    },
+    {
+      "name": "パスワード",
+      "physicalName": "password",
+      "visible": true,
+      "editable": false,
+      "required": true,
+      "domain": "パスワード",
+      "caption": "パスワード"
+    },
+    {
+      "name": "ログインボタン",
+      "physicalName": "LoginButton",
+      "dataType": "Button",
+      "visible": true,
+      "caption": "ログイン",
+      "description": "ログイン後はダッシュボードに遷移する"
+    }
+  ]
+}

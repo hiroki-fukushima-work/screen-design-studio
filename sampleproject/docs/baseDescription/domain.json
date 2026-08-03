@@ -1,0 +1,455 @@
+{
+"domains": [
+{
+"domainName": "ユーザーID",
+"domainPhysicalName": "UserId",
+"dataType": "string",
+"minLength": 8,
+"maxLength": 128,
+"note": "Cognitoに依存する"
+},
+{
+"domainName": "ユーザー名",
+"domainPhysicalName": "UserName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "パスワード",
+"domainPhysicalName": "Password",
+"dataType": "password",
+"minLength": 8,
+"maxLength": 128,
+"note": "Cognitoに依存する"
+},
+{
+"domainName": "日付",
+"domainPhysicalName": "Date",
+"dataType": "LocalDate",
+"displayFormat": "YYYY/MM/DD",
+"note": "フォーマットはYYYY/MM/DD。JSON形式ではYYYY-MM-DD。JSONなどで日本時刻を明示的に埋め込めない場合でも、本システムでは日本標準時(JST UTC+09:00)の日付として扱う。DBやJavaはLocalDateを利用する"
+},
+{
+"domainName": "日時",
+"domainPhysicalName": "DateTime",
+"dataType": "LocalDateTime",
+"displayFormat": "YYYY/MM/DD hh:mm:ss",
+"note": "フォーマットはYYYY/MM/DD hh:mm:ss。JSON形式はISO8601形式(例: 2027-04-01T10:30:15)。タイムゾーンは日本標準時(JST UTC+09:00)とする。DBやJavaはLocalDateTimeを利用する"
+},
+{
+"domainName": "開始日",
+"domainPhysicalName": "StartDate",
+"domain": "日付",
+"note": ""
+},
+{
+"domainName": "終了日",
+"domainPhysicalName": "EndDate",
+"domain": "日付",
+"note": ""
+},
+{
+"domainName": "作成日時",
+"domainPhysicalName": "CreatedAt",
+"domain": "日時",
+"note": ""
+},
+{
+"domainName": "更新日時",
+"domainPhysicalName": "UpdatedAt",
+"domain": "日時",
+"note": "削除は論理削除なので更新日"
+},
+{
+"domainName": "削除フラグ",
+"domainPhysicalName": "DeletedFlag",
+"dataType": "boolean",
+"note": ""
+},
+{
+"domainName": "オリジナルファイル名",
+"domainPhysicalName": "OriginalFileName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "管理ファイル名",
+"domainPhysicalName": "StoredFileName",
+"dataType": "string",
+"kind": "英字+数字+\".\"",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "ロールID",
+"domainPhysicalName": "RoleId",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 32,
+"note": ""
+},
+{
+"domainName": "ロール名",
+"domainPhysicalName": "RoleName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "金額",
+"domainPhysicalName": "Amount",
+"dataType": "bigint",
+"min": -999999999999999999,
+"max": 999999999999999999,
+"displayFormat": "#,##0",
+"note": "Java：BigDecimal、DB：DECIMAL(18,0)"
+},
+{
+"domainName": "品名",
+"domainPhysicalName": "ItemName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "分割回数",
+"domainPhysicalName": "InstallmentCount",
+"dataType": "integer",
+"min": 1,
+"max": 60,
+"note": ""
+},
+{
+"domainName": "回次",
+"domainPhysicalName": "SequenceNo",
+"dataType": "integer",
+"min": 1,
+"max": 60,
+"note": ""
+},
+{
+"domainName": "文書番号",
+"domainPhysicalName": "DocumentNo",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 32,
+"note": "現在の運用に準拠する"
+},
+{
+"domainName": "支出決議番号",
+"domainPhysicalName": "PaymentDecisionNo",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 32,
+"note": "現在の運用に準拠する"
+},
+{
+"domainName": "オーダー番号",
+"domainPhysicalName": "OrderNo",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 32,
+"note": "現在の運用に準拠する"
+},
+{
+"domainName": "調達ID",
+"domainPhysicalName": "ProcurementId",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 32,
+"note": "現在の運用に準拠する"
+},
+{
+"domainName": "案件名",
+"domainPhysicalName": "ProjectName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "要員名",
+"domainPhysicalName": "PersonName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "件名",
+"domainPhysicalName": "Subject",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "取引先名称",
+"domainPhysicalName": "VendorName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "住所",
+"domainPhysicalName": "Address",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "付帯情報",
+"domainPhysicalName": "ExtensionValue",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 512,
+"note": ""
+},
+{
+"domainName": "組織ID",
+"domainPhysicalName": "OrganizationId",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 32,
+"note": ""
+},
+{
+"domainName": "組織名",
+"domainPhysicalName": "OrganizationName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "検査結果",
+"domainPhysicalName": "InspectorResult",
+"dataType": "boolean",
+"note": ""
+},
+{
+"domainName": "ステータスID",
+"domainPhysicalName": "StatusId",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 32,
+"note": ""
+},
+{
+"domainName": "ステータス名",
+"domainPhysicalName": "StatusName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": "編集中、調達中、発注待ち、納品待ち、検査待ち、請求書受領待ち、支払い待ち、完了、中止"
+},
+{
+"domainName": "通貨ID",
+"domainPhysicalName": "CurrencyId",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 16,
+"note": ""
+},
+{
+"domainName": "通貨名",
+"domainPhysicalName": "CurrencyName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 32,
+"note": ""
+},
+{
+"domainName": "原議区分",
+"domainPhysicalName": "ApprovalType",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 16,
+"note": "現在の運用に準拠する"
+},
+{
+"domainName": "原議名",
+"domainPhysicalName": "ApprovalName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "調達区分",
+"domainPhysicalName": "ProcurementType",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 16,
+"note": "現在の運用に準拠する"
+},
+{
+"domainName": "調達名",
+"domainPhysicalName": "ProcurementName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "発注区分",
+"domainPhysicalName": "OrderType",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 16,
+"note": "現在の運用に準拠する"
+},
+{
+"domainName": "発注名",
+"domainPhysicalName": "OrderName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "契約方式区分",
+"domainPhysicalName": "ContractType",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 16,
+"note": "現在の運用に準拠する"
+},
+{
+"domainName": "契約方式名",
+"domainPhysicalName": "ContractName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": "1回前払い、1回後払い、複数回前払い、複数回後払い"
+},
+{
+"domainName": "支払条件区分",
+"domainPhysicalName": "PaymentConditionType",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 16,
+"note": "現在の運用に準拠する"
+},
+{
+"domainName": "支払条件名",
+"domainPhysicalName": "PaymentConditionName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "支払方法区分",
+"domainPhysicalName": "PaymentMethodType",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 16,
+"note": "現在の運用に準拠する"
+},
+{
+"domainName": "支払方法名",
+"domainPhysicalName": "PaymentMethodName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "検収区分",
+"domainPhysicalName": "InspectionType",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 16,
+"note": ""
+},
+{
+"domainName": "検収名",
+"domainPhysicalName": "InspectionName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "受領方法区分",
+"domainPhysicalName": "ReceiptMethodType",
+"dataType": "string",
+"kind": "英字大文字+数字",
+"minLength": 1,
+"maxLength": 16,
+"note": ""
+},
+{
+"domainName": "受領方法名",
+"domainPhysicalName": "ReceiptMethodName",
+"dataType": "string",
+"kind": "全ての文字列",
+"minLength": 1,
+"maxLength": 256,
+"note": ""
+},
+{
+"domainName": "親組織ID",
+"domainPhysicalName": "ParentOrganizationId",
+"domain": "組織ID",
+"note": ""
+},
+{
+"domainName": "作成者ID",
+"domainPhysicalName": "CreatedBy",
+"domain": "ユーザーID",
+"note": ""
+},
+{
+"domainName": "更新者ID",
+"domainPhysicalName": "UpdatedBy",
+"domain": "ユーザーID",
+"note": "削除は論理削除なので更新者"
+}
+]
+}

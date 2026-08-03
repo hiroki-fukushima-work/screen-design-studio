@@ -1,0 +1,19 @@
+{
+  "configs": [
+    {
+      "itemname": "installment_count",
+      "value": 60,
+      "description": "分割回数"
+    },
+    {
+      "itemname": "procurement_request_max_count",
+      "value": 100,
+      "description": "1回のAPIで返却可能な調達案件の最大件数"
+    },
+    {
+      "itemname": "default_end_date",
+      "value": "9999/12/31",
+      "description": "終了日のデフォルト値、この日付の場合は画面上は空で表示する"
+    }
+  ]
+}

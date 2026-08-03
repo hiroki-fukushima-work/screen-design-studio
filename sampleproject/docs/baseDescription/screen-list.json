@@ -1,0 +1,18 @@
+{
+  "screens": [
+    {
+      "screenId": "login",
+      "screenName": "ログイン画面",
+      "screenType": "normal",
+      "fileName": "login.json",
+      "description": "ログイン画面"
+    },
+    {
+      "screenId": "dashbord",
+      "screenName": "ダッシュボード画面",
+      "screenType": "normal",
+      "fileName": "dashbord.json",
+      "description": "ダッシュボード画面"
+    }
+  ]
+}
